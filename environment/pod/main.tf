@@ -1,5 +1,5 @@
 module "resource_group" {
-    source = "../../child/azurerm_resource_group"
-    rgs=var.rgs
-  
+  source = "../../child/azurerm_resource_group"
+  rgs    = var.rgs
+
 }
